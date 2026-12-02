@@ -1,0 +1,32 @@
+Python 3.11.9 | Windows-10-10.0.26300-SP0
+HEAD: 2f93a698b14ccf0bf67969b54ad77b86adbda14a
+The Day 18 changes are in the working tree. The HEAD identifies the starting commit.
+
+PS> python lab/tools/check_frozen.py --json
+{
+  "checked": 39,
+  "issues": [
+    {
+      "status": "CHANGED",
+      "path": "docs/RULES.md",
+      "reason": "SHA-256 differs from release manifest"
+    }
+  ]
+}
+Exit code: 1
+
+The following pytest runs are pending FROZEN verification:
+- smoke
+- CP1, CP2, CP3 and CP4 autograder marker groups
+- full autograder
+- student tests
+- entire suite
+
+Working-tree SHA-256 for source, standalone probes and test scaffold:
+32d139fa25c279d51fd9cdd20d67ae70e21885fc71ff4b9d21488f0e19beae3e  lab/src/memory_store.py
+d21c26080e921ca62c640968efc8bd4a5026caf6c5a8b4919425e7c66b1d4727  lab/src/agent_baseline.py
+b525669940ab51b54eacc793f155980135cd3c96adcf4b03db03d679fcadbb01  lab/src/agent_advanced.py
+12af86987749d8064b55b6dcc527b14e064548a0271eaf62ae346d906d3aece7  lab/src/benchmark.py
+eceb7d084b938001134b838bf5a9b2b8a6c1171c97e6a8f44ca32036bbb97618  lab/tests/student/probe_core.py
+f47e8509e9dc6c52ef4e7dfc18b5d8fc8e3fa92e2a160d24ee320d5512e35bf6  lab/tests/student/probe_bonuses.py
+dfe2f214df6cb695c88085704d6cdd38bd97dee1547d8e4fd103bc501a82c2c7  lab/tests/student/test_agents.py

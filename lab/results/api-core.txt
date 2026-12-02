@@ -1,0 +1,8 @@
+CP1 PASS estimator, UTF-8 CRUD, isolation, paths and extraction. Summary 17/1125 tokens, 11 compactions.
+CP2 PASS same-thread recall, fresh-thread and cross-user isolation, no User.md
+CP2 PASS per-turn accounting and replay: 17 conversation tokens, 18 prompt tokens
+CP3 PASS reload, same thread names across users, correction, questions and noise
+Reopened A: Tên: Gia Hân. Nơi ở hiện tại: Tuy Hòa. Nghề nghiệp hiện tại: kiểm thử phần mềm.
+Fresh prompt: 28 tokens including persistent profile and current question
+CP3 PASS equal long inputs: Baseline 56280, Advanced 5262, 46 compactions
+CP4 PASS fresh recall threads, interleaved training and recall, counters include all threads, NFC and score bounds.

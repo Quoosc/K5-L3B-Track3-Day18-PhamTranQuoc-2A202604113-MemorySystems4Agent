@@ -1,0 +1,5 @@
+Code commit: c91ca2d06eda83e3b5111159cb0bdecd4690759b
+Command: python lab/tools/test_lab.py lab/tests/student/test_agents.py::test_transient_trip_does_not_replace_residence -q
+.                                                                        [100%]
+1 passed in 0.05s
+Exit code: 0

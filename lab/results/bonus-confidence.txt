@@ -1,0 +1,6 @@
+Same synthetic statements and recall question for both runs.
+threshold=0.50, profile=['- name: Gia Hân', '- interests: leo núi']
+reopened recall: Tên: Gia Hân. Mối quan tâm kỹ thuật: leo núi.
+threshold=0.70, profile=['- name: Gia Hân']
+reopened recall: Tên: Gia Hân.
+PASS confidence threshold changes persistence and recall after restart.

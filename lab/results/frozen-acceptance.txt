@@ -1,0 +1,25 @@
+Code commit: c91ca2d06eda83e3b5111159cb0bdecd4690759b
+Restore source for docs/RULES.md only: fab9df1fdb1654067011e421e7fe56078792d5dc
+RULES.md SHA-256: 1fdeb4be7147960e7d1be927a2207c88f1e561175e723582a03b7a9897906be1
+Environment: Python 3.11.9 | Windows-10-10.0.26300-SP0 | core .venv
+Tracked source, tests and rules match HEAD (git diff --exit-code HEAD -- docs/RULES.md lab/src lab/tests).
+
+PS> python -B lab/tools/check_frozen.py --json
+{
+  "checked": 39,
+  "issues": []
+}
+Exit code: 0
+
+SHA-256 of evidence generated on this commit. Logs use LF. Benchmark logs omit the final blank line.
+0c72b364f519f54242336c844f2776a6fae143d66d8739fc6891e463a70fcea5  pytest-smoke.txt
+7ad8ed490b0d30ee09e16b52dba07aac44133d58c1e39354476e47c8de2836c1  pytest-core.txt
+11ff2ad5e6e0aeab2ebdfe2431126742136f9e3612b7d7999ad722f0bd88d3d8  pytest-student.txt
+b143616f3a2458d65724e27a7b2bace302f84fc848c8dd99a7d15b52261ce808  regression-c6.txt
+30ac9789da8480fb414e3572da520d27b7db2d2b31286023bc74a785afd2a97b  pytest-suite.txt
+b118688f67e3e845d05665d5698a73cd5dedcd45f98ef33045434f3a2928bbc6  api-core.txt
+f57dcda34c4f34d10f146bb2c728ce05b1b17b38f371b67da7000dc5618ca267  benchmark.txt
+f57dcda34c4f34d10f146bb2c728ce05b1b17b38f371b67da7000dc5618ca267  benchmark-repeat.txt
+c8c8f6ea1541a8dc04d19f07e306d2d9c8ae9e1b89301ffe813c66cdf82cfcbb  bonus-confidence.txt
+2258e840a129f48bd96f650e3c204c25b862a373b44650246dc4d1aeae748c74  bonus-decay.txt
+3d49711f9eef6786956b7593b7e2fc380069e6d62aafe69e1c06a86ee236c101  bonus-live.txt

@@ -1,0 +1,9 @@
+lifetime_seconds=0, name last confirmed at t=50, correction at t=10
+t=69 after restart: Tên: Gia Hân. Nơi ở hiện tại: Tuy Hòa.
+t=70 after restart: Tên: Gia Hân. Nơi ở hiện tại: Tuy Hòa.
+t=70 original thread: tên: gia hân. nơi ở hiện tại: tuy hòa.
+lifetime_seconds=60, name last confirmed at t=50, correction at t=10
+t=69 after restart: Tên: Gia Hân. Nơi ở hiện tại: Tuy Hòa.
+t=70 after restart: Tên: Gia Hân.
+t=70 original thread: tên: gia hân.
+PASS the age boundary hides an old fact even after restart and in the original thread.

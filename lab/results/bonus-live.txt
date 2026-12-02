@@ -1,0 +1,71 @@
+Code commit: c91ca2d06eda83e3b5111159cb0bdecd4690759b
+Local provider: llama.cpp 0.5.0-dev (build 11193, commit 4e7481175)
+Model: Qwen2.5-0.5B-Instruct-GGUF Q4_K_M
+Endpoint: 127.0.0.1 only, no API keys
+SDK: langchain-openai 1.8.5
+Model SHA-256: 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db
+Runtime config: CPU, 4 threads, context 1024, max output 120
+Model file bytes: 491400032
+Command: python -X utf8 -B lab/src/benchmark.py --bonus-live
+Provider: custom
+Model: qwen2.5-0.5b-instruct-q4_k_m
+Python: 3.11.9
+offline Baseline training (0.000s)
+  Prompt: Tôi tên là Gia Hân. Tôi đang sống ở Pleiku.
+  Response: Mình đã ghi nhận.
+  Tokens: estimate prompt = 11 | provider input = None | provider output = None
+offline Baseline training (0.000s)
+  Prompt: Tôi không còn ở Pleiku, giờ tôi chuyển sang sống ở Tuy Hòa.
+  Response: Mình đã ghi nhận.
+  Tokens: estimate prompt = 31 | provider input = None | provider output = None
+offline Baseline fresh-recall (0.001s)
+  Prompt: Mình tên gì và hiện tại đang ở đâu?
+  Response: Mình chưa có thông tin đó.
+  Tokens: estimate prompt = 9 | provider input = None | provider output = None
+  Fresh recall: 0.0
+  Superseded location present: False
+offline Advanced training (0.009s)
+  Prompt: Tôi tên là Gia Hân. Tôi đang sống ở Pleiku.
+  Response: Mình đã ghi nhận.
+  Tokens: estimate prompt = 22 | provider input = None | provider output = None
+offline Advanced training (0.007s)
+  Prompt: Tôi không còn ở Pleiku, giờ tôi chuyển sang sống ở Tuy Hòa.
+  Response: Mình đã ghi nhận.
+  Tokens: estimate prompt = 42 | provider input = None | provider output = None
+offline Advanced fresh-recall (0.002s)
+  Prompt: Mình tên gì và hiện tại đang ở đâu?
+  Response: Tên: Gia Hân. Nơi ở hiện tại: Tuy Hòa.
+  Tokens: estimate prompt = 20 | provider input = None | provider output = None
+  Fresh recall: 1.0
+  Superseded location present: False
+live Baseline training (0.751s)
+  Prompt: Tôi tên là Gia Hân. Tôi đang sống ở Pleiku.
+  Response: Xin chào Gia Hân! Tôi tên là Qwen, một trợ lý AI được tạo ra bởi Alibaba Cloud. Tôi có thể giúp gì cho bạn?
+  Tokens: estimate prompt = 11 | provider input = 44 | provider output = 34
+live Baseline training (0.309s)
+  Prompt: Tôi không còn ở Pleiku, giờ tôi chuyển sang sống ở Tuy Hòa.
+  Response: Xin lỗi, tôi không thể giúp bạn thêm nữa.
+  Tokens: estimate prompt = 53 | provider input = 104 | provider output = 13
+live Baseline fresh-recall (1.148s)
+  Prompt: Mình tên gì và hiện tại đang ở đâu?
+  Response: Tôi là Qwen, một mô hình ngôn ngữ lớn được tạo ra bởi Alibaba Cloud. Tôi không có tên cụ thể, vì tôi không có thông tin cá nhân. Tôi được tạo ra để giúp đỡ người dùng thông qua việc trả lời câu hỏi và tạo ra văn bản dựa trên dữ liệu học. Tôi không có địa điểm cụ thể hoặc thời gian hiện tại.
+  Tokens: estimate prompt = 9 | provider input = 40 | provider output = 77
+  Fresh recall: 0.0
+  Superseded location present: False
+live Advanced training (0.787s)
+  Prompt: Tôi tên là Gia Hân. Tôi đang sống ở Pleiku.
+  Response: # User - name: Gia Hân - location: Pleiku
+  Tokens: estimate prompt = 75 | provider input = 110 | provider output = 18
+live Advanced training (0.627s)
+  Prompt: Tôi không còn ở Pleiku, giờ tôi chuyển sang sống ở Tuy Hòa.
+  Response: # User - name: Gia Hân - location: Tuy Hòa
+  Tokens: estimate prompt = 101 | provider input = 155 | provider output = 19
+live Advanced fresh-recall (0.330s)
+  Prompt: Mình tên gì và hiện tại đang ở đâu?
+  Response: Tên của bạn là Gia Hân và hiện tại đang ở Tuy Hòa.
+  Tokens: estimate prompt = 73 | provider input = 107 | provider output = 18
+  Fresh recall: 1.0
+  Superseded location present: False
+Server peak working set bytes: 523161600
+Server CPU seconds: 17.71875
+Exit code: 0
