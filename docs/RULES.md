@@ -2,7 +2,7 @@
 
 ## Làm cá nhân và sử dụng AI
 
-Đây là bài cá nhân. Được trao đổi khái niệm, cách đọc lỗi và dùng AI để hỏi kiến thức, nhận gợi ý code hoặc chẩn đoán lỗi. Bạn phải tự kiểm chứng, hiểu và giải thích code nộp. Ghi công cụ AI, phần hỗ trợ và nguồn tham khảo trong báo cáo. Không nhận bài làm thay, sao chép bài người khác, bịa log hay nhờ AI viết kết quả chưa chạy.
+Đây là bài cá nhân. Ghi công cụ AI, phần hỗ trợ và nguồn tham khảo trong báo cáo. Không nhận bài làm thay, sao chép bài người khác, bịa log hay nhờ AI viết kết quả chưa chạy.
 
 ## Phạm vi được sửa
 
