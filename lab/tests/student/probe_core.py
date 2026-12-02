@@ -1,4 +1,4 @@
-"""Standalone CP1–CP4 API checks prepared by SOL."""
+"""Standalone CP1–CP4 API checks."""
 from __future__ import annotations
 
 import unicodedata

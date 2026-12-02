@@ -1,4 +1,4 @@
-"""SOL's standalone B1/B2 comparisons. Run directly with Python."""
+"""Standalone B1/B2 comparisons. Run directly with Python."""
 from __future__ import annotations
 
 import argparse

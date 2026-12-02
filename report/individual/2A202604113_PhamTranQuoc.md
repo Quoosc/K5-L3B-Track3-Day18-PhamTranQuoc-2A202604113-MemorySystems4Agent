@@ -100,7 +100,7 @@ Tái hiện B3 bằng venv riêng có `langchain-openai==1.8.5`. Khởi động 
 
 Dựa trên các bằng chứng trong bảng, bài tự chấm **100/100 điểm bắt buộc và 10/10 điểm bonus**. Giảng viên xác nhận điểm chính thức.
 
-Tôi thực hiện và giám sát bài lab, xem xét các thay đổi trong mã nguồn và đối chiếu kết quả nghiệm thu trước khi nộp bài. Tôi sử dụng Codex (SOL) để hỗ trợ triển khai bốn module, sửa lỗi C5/C6, viết và chạy kiểm thử, đo benchmark và soạn phần phản ánh dựa trên các kết quả tôi đã xem xét. Tài liệu đối chiếu gồm [hợp đồng](../../docs/contracts.md), [rubric](../../docs/RUBRIC.md) và [quy định](../../docs/RULES.md).
+Tôi thực hiện và giám sát bài lab, xem xét các thay đổi trong mã nguồn và đối chiếu kết quả nghiệm thu trước khi nộp bài. Tôi sử dụng công cụ AI để hỗ trợ gợi ý triển khai bốn module, chẩn đoán lỗi C5/C6, viết và chạy kiểm thử, đo benchmark. Phần phản ánh cá nhân do tôi tự viết từ các kết quả đã kiểm tra. Tài liệu đối chiếu gồm [hợp đồng](../../docs/contracts.md), [rubric](../../docs/RUBRIC.md) và [quy định](../../docs/RULES.md).
 
 ### Phản ánh cá nhân
 
