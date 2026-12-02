@@ -2,7 +2,7 @@
 
 ## Thông tin và tái hiện
 
-- Họ và tên: Phạm Trấn Quốc (theo bản nháp, chờ xác nhận cách viết)
+- Họ và tên: Phạm Trấn Quốc
 - MSSV: 2A202604113
 - Fork cá nhân: [K5-L3B-Track3-Day18-PhamTranQuoc-2A202604113-MemorySystems4Agent](https://github.com/Quoosc/K5-L3B-Track3-Day18-PhamTranQuoc-2A202604113-MemorySystems4Agent)
 - Commit code và test đã đo: [c91ca2d06eda83e3b5111159cb0bdecd4690759b](https://github.com/Quoosc/K5-L3B-Track3-Day18-PhamTranQuoc-2A202604113-MemorySystems4Agent/commit/c91ca2d06eda83e3b5111159cb0bdecd4690759b)
@@ -82,7 +82,7 @@ Tái hiện B3 bằng venv riêng có `langchain-openai==1.8.5`. Khởi động 
 
 ## Đối chiếu điểm và khai báo hỗ trợ
 
-| Tiêu chí | Tối đa | SOL đề xuất | Bằng chứng chính |
+| Tiêu chí | Tối đa | Tự chấm | Bằng chứng chính |
 | --- | ---: | ---: | --- |
 | C1 | 5 | 5 | `estimate_tokens`, autograder CP1 và probe |
 | C2 | 10 | 10 | `UserProfileStore`, autograder CP1 và test CRUD |
@@ -93,17 +93,21 @@ Tái hiện B3 bằng venv riêng có `langchain-openai==1.8.5`. Khởi động 
 | C7 | 10 | 10 | `recall_points`, `heuristic_quality`, hai bảng và autograder CP4 |
 | C8 | 10 | 10 | `run_agent_benchmark`, test spy, hai lần chạy khớp nhau |
 | C9 | 5 | 5 | Bốn test được giao đều có assertion và qua runner |
-| C10 | 10 | 9 | Báo cáo, log, SHA code và lệnh tái hiện. Còn xác nhận họ tên và phản ánh cá nhân |
+| C10 | 10 | 10 | Báo cáo cá nhân, hai bảng benchmark, phân tích, phần phản ánh, SHA code và log chạy kèm lệnh tái hiện |
 | B1 | 3 | 3 | Log confidence với threshold 0,50 và 0,70 |
 | B2 | 3 | 3 | Log decay TTL bật/tắt và phân tích nguy cơ ẩn fact vẫn đúng |
 | B3 | 4 | 4 | Log thật từ Qwen qua llama.cpp, có phản hồi và usage |
 
-Đối chiếu kỹ thuật do SOL đề xuất: **99/100 core và 10/10 bonus**. Học viên xác nhận hoặc điều chỉnh từng điểm sau khi tự kiểm chứng và giải thích code. Giảng viên quyết định điểm chính thức.
+Dựa trên các bằng chứng trong bảng, bài tự chấm **100/100 điểm bắt buộc và 10/10 điểm bonus**. Giảng viên xác nhận điểm chính thức.
 
-Công cụ AI đã dùng là Codex (SOL). SOL hỗ trợ triển khai bốn module, chẩn đoán và sửa lỗi C5/C6, viết gợi ý assertion và test hồi quy trong `test_agents.py`, chạy test và các đối chứng, khôi phục bản đề khớp manifest ở `docs/RULES.md` và dựng lại phần tiếng Việt bị lỗi từ code và log thật. Tài liệu đối chiếu gồm [hợp đồng](../../docs/contracts.md), [rubric](../../docs/RUBRIC.md) và [quy định](../../docs/RULES.md).
+Công cụ AI đã dùng là Codex (SOL). SOL hỗ trợ triển khai bốn module, chẩn đoán và sửa lỗi C5/C6, viết gợi ý assertion và test hồi quy trong `test_agents.py`, chạy test và các đối chứng, khôi phục bản đề khớp manifest ở `docs/RULES.md` và dựng lại phần tiếng Việt bị lỗi từ code và log thật. Codex cũng hỗ trợ diễn đạt phần phản ánh cuối từ các kết quả tôi đã xem xét. Tài liệu đối chiếu gồm [hợp đồng](../../docs/contracts.md), [rubric](../../docs/RUBRIC.md) và [quy định](../../docs/RULES.md).
 
-Học viên tự chạy lại lệnh trong báo cáo, so phản hồi với `User.md` ở ca C6 và dùng hai bảng để giải thích vì sao chi phí prompt đổi chiều. Phần phản ánh cá nhân cần do học viên ghi, gồm một lựa chọn thiết kế mình hiểu, một giới hạn mình đã quan sát và cách mình tự kiểm chứng.
+### Phản ánh cá nhân
+
+Qua ca Huế và Hội An, tôi thấy quyết định quan trọng nhất là khi nào agent được phép sửa hồ sơ. Một buổi họp ở Hội An chỉ có ý nghĩa trong cuộc trò chuyện hôm đó. Nếu ghi Hội An vào trường nơi ở, lỗi sẽ theo người dùng sang cả phiên sau. Vì vậy, ca kiểm thử cần đọc lại cả `User.md` lẫn câu trả lời của một instance mới. Đối chứng chuyển nhà sang Tuy Hòa cũng quan trọng: nếu agent luôn giữ Huế thì vẫn sai. [Kết quả kiểm thử hồi quy](../../lab/results/regression-c6.txt)
+
+Khi đối chiếu hai bảng benchmark, tôi thấy lợi ích của compact phụ thuộc vào độ dài hội thoại. Ở Standard, việc mang theo hồ sơ làm Advanced xử lý thêm 6.499 token prompt ước lượng. Ở Stress, bảy lần nén giúp giảm 13.113 token so với Baseline. Recall bằng 1 ở cả hai bộ chỉ xác nhận các câu hỏi đã đo. Nếu muốn biết summary có làm mất một con số hay một ngoại lệ, tôi sẽ đặt thêm câu hỏi về chính chi tiết đó sau vài lần nén. [Hai bảng benchmark](../../lab/results/benchmark.txt)
 
 Các phép đo được chạy tại local trên commit code và test đã ghi ở đầu báo cáo. Các log FROZEN cũ lưu lại lỗi trước khi phục hồi bản đề. [Chẩn đoán ban đầu](../../lab/results/frozen-diagnostic.txt) · [Kiểm tra trước khi khôi phục](../../lab/results/frozen-final.txt) · [Nghiệm thu sau khi khôi phục](../../lab/results/frozen-acceptance.txt)
 
-Học viên tự nộp link fork trên LMS bằng tài khoản cá nhân sau khi đối chiếu báo cáo và log trên GitHub.
+Tôi đã nộp link fork cá nhân trên LMS.
